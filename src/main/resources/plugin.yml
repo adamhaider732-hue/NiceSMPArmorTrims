@@ -1,0 +1,7 @@
+name: NiceSMPArmorTrims
+version: 2.1.0
+main: com.nicesmp.armortrims.ArmorTrimsPlugin
+api-version: '1.21'
+description: Functional Armor Trims for Prism SMP - server side only, no client mod required
+author: PrismSMP
+website: discord.gg/mZfuP5Fkw9
